@@ -1,10 +1,12 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using MinhaBiblioteca.UI;
+using System.Diagnostics.CodeAnalysis;
 using System.Windows.Forms;
 
 namespace MinhaBiblioteca
 {
+    [ExcludeFromCodeCoverage]
     internal static class Program
     {
         /// <summary>
@@ -12,9 +14,7 @@ namespace MinhaBiblioteca
         /// </summary>
         [System.STAThread]
         static void Main()
-        {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
+        {            
             ApplicationConfiguration.Initialize();
 
             //var host = CreateHostBuilder().Build();

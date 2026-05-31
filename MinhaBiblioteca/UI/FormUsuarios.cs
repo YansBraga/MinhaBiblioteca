@@ -1,11 +1,13 @@
-using MinhaBiblioteca.Enums;
-using MinhaBiblioteca.Model;
 using DevExpress.XtraEditors;
 using DevExpress.XtraGrid;
 using DevExpress.XtraGrid.Views.Grid;
+using MinhaBiblioteca.Enums;
+using MinhaBiblioteca.Model;
+using System.Diagnostics.CodeAnalysis;
 
 namespace MinhaBiblioteca.UI
 {
+    [ExcludeFromCodeCoverage]
     public partial class FormUsuarios : XtraForm
     {
         private GridControl gridUsuarios;

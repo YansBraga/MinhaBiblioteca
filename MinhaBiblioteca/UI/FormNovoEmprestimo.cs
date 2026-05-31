@@ -1,8 +1,10 @@
 using MinhaBiblioteca.Model;
 using DevExpress.XtraEditors;
+using System.Diagnostics.CodeAnalysis;
 
 namespace MinhaBiblioteca.UI
 {
+    [ExcludeFromCodeCoverage]
     public partial class FormNovoEmprestimo : XtraForm
     {
         private DevExpress.XtraEditors.ComboBoxEdit cmbUsuario, cmbLivro;

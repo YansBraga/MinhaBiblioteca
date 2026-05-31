@@ -1,9 +1,11 @@
 using MinhaBiblioteca.Repository;
 using MinhaBiblioteca.Services;
 using DevExpress.XtraEditors;
+using System.Diagnostics.CodeAnalysis;
 
 namespace MinhaBiblioteca.UI
 {
+    [ExcludeFromCodeCoverage]
     public partial class FormPrincipal : XtraForm
     {
         // Repositórios (dados em memória - instância única compartilhada)

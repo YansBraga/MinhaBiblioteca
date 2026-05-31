@@ -2,9 +2,11 @@ using MinhaBiblioteca.Model;
 using DevExpress.XtraEditors;
 using DevExpress.XtraGrid;
 using DevExpress.XtraGrid.Views.Grid;
+using System.Diagnostics.CodeAnalysis;
 
 namespace MinhaBiblioteca.UI
 {
+    [ExcludeFromCodeCoverage]
     public partial class FormMultas : XtraForm
     {
         private GridControl gridMultas;
